@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mhyles Gabb Aguilar | Web Developer & Designer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ========== NAVIGATION: sticky, transparent, blurs on scroll ========== -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="logo">MGA</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+    <nav class="navbar">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO: full-height, glassmorphism card, gradient bg ========== -->
+    <section id="hero" class="section hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content reveal">
+        <div class="hero-glass">
+          <h1 class="hero-name">Mhyles Gabb Aguilar</h1>
+          <p class="hero-tagline">Web Developer & Designer</p>
+          <a href="#contact" class="cta-button">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT: split-screen, photo left, Hello! + bio right ========== -->
+    <section id="about" class="section about">
+      <h2 class="section-heading-bg" aria-hidden="true">About</h2>
+      <div class="about-inner reveal">
+        <div class="about-photo">
+          <img src="css/photo.jpg" alt="Portrait of Mhyles Gabb Aguilar" class="about-photo-img" />
+        </div>
+        <div class="about-content">
+          <h2 class="about-hello">Hello!</h2>
+          <p class="about-bio">
+            I'm Mhyles Gabb Aguilar, a Web Developer and Designer focused on building clean, responsive interfaces and memorable digital experiences. I combine code and design to ship products that look and feel right.
+          </p>
+          <p class="about-bio">
+            Based in the Philippines, I work with HTML, CSS, and JavaScript to create accessible, performant websites. I'm always learning new tools and approaches to stay sharp and deliver work that stands out.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TOOLS & SKILLS: masonry grid, floating animation ========== -->
+    <section id="skills" class="section skills">
+      <h2 class="section-heading-bg" aria-hidden="true">Skills</h2>
+      <div class="skills-inner reveal">
+        <h2 class="section-title">Tools & Skills</h2>
+        <div class="skills-masonry">
+          <!-- Frontend Core -->
+          <div class="skill-item skill-float-1">HTML5 / CSS3 / JavaScript (ES6+)</div>
+          <div class="skill-item skill-float-2">React.js</div>
+          <div class="skill-item skill-float-3">Vue.js</div>
+          <div class="skill-item skill-float-2">Tailwind CSS</div>
+          <div class="skill-item skill-float-1">Bootstrap</div>
+          <div class="skill-item skill-float-3">Sass / SCSS</div>
+
+          <!-- Development Tools -->
+          <div class="skill-item skill-float-1">Git &amp; GitHub</div>
+          <div class="skill-item skill-float-2">VS Code / Terminal</div>
+          <div class="skill-item skill-float-3">Chrome DevTools</div>
+          <div class="skill-item skill-float-2">NPM / Yarn / Vite</div>
+
+          <!-- Design & UX -->
+          <div class="skill-item skill-float-1">Figma / Adobe XD</div>
+          <div class="skill-item skill-float-2">Responsive Design</div>
+          <div class="skill-item skill-float-3">UI/UX Principles</div>
+          <div class="skill-item skill-float-1">Wireframing &amp; Prototyping</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS: tilted grid, straighten on hover ========== -->
+    <section id="projects" class="section projects">
+      <h2 class="section-heading-bg" aria-hidden="true">Projects</h2>
+      <div class="projects-inner reveal">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-gallery">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="css/1.png" alt="Project 1 preview" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3>Project One</h3>
+              <p>Responsive web application with modern UI.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="css/2.png" alt="Project 2 preview" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3>Project Two</h3>
+              <p>UI/UX design and front-end implementation.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="css/3.png" alt="Project 3 preview" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3>Project Three</h3>
+              <p>Single-page portfolio and branding.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="css/4.png" alt="Project 4 preview" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3>Project Four</h3>
+              <p>Additional featured work.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT: Get in Touch, large social icons, border-bottom form ========== -->
+    <section id="contact" class="section contact">
+      <h2 class="section-heading-bg" aria-hidden="true">Contact</h2>
+      <div class="contact-inner reveal">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-social">
+          <a href="https://www.facebook.com/share/1AMDVdaagG/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">FB</a>
+          <a href="https://www.instagram.com/mhylesgabbaguilar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">IG</a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <input type="text" id="name" name="name" required placeholder="Name" class="contact-input" />
+          <input type="email" id="email" name="email" required placeholder="Email" class="contact-input" />
+          <textarea id="message" name="message" rows="1" required placeholder="Message" class="contact-input contact-textarea"></textarea>
+          <button type="submit" class="submit-btn">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Mhyles Gabb Aguilar</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
